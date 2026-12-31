@@ -1,7 +1,7 @@
 IVY LIGHT
 =========
 
-Version 3.6.1
+Version 3.6.2
 
 New in 3.6: IVY Gear, the mouse can take the colors of the light strip.
 
