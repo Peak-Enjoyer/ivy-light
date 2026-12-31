@@ -1,7 +1,9 @@
 IVY LIGHT
 =========
 
-Version 3.4.1
+Version 3.5.0
+
+New in 3.5: IVY Halo, the LED strip in the room, from the PC (Bluetooth).
 
 New in 3.3: Spin, one light in your color going round and round.
 
@@ -22,7 +24,7 @@ SyncLight and has modes the original does not have:
   Useful      PC Load & Heat, CPU Temperature, Focus Timer, Daylight...
   My Colors   One Color, Two-Color Drift, Gradient, Paint
 
-IVY Light is a part of IVY Toolbox. The four apps are one program with one
+IVY Light is a part of IVY Toolbox. The apps are one program with one
 home screen. This project has the whole program, so it can be built and
 installed on its own.
 
