@@ -1,7 +1,7 @@
 IVY LIGHT
 =========
 
-Version 3.4.0
+Version 3.4.1
 
 New in 3.3: Spin, one light in your color going round and round.
 
