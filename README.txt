@@ -1,9 +1,9 @@
 IVY LIGHT
 =========
 
-Version 3.1.0
+Version 3.3.1
 
-New in 3.1: PC Load & Heat can now show video memory temperature.
+New in 3.3: Spin, one light in your color going round and round.
 
 The whole IVY Toolbox is included, so this version also has IVY Glow (the
 RGB lights inside the PC) and the Sync Presets tab.
