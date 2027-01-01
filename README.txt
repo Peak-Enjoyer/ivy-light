@@ -1,7 +1,10 @@
 IVY LIGHT
 =========
 
-Version 4.1.0
+Version 4.2.0
+
+New in 4.2: the Equalizer and the preset Sound Mountains can take the colors
+of your screen. The light moves with the music, the main monitor colors it.
 
 New in 4.1: IVY Touch, your Android phone in a window on the PC, over Wi-Fi.
 It uses scrcpy, which it gets from its makers on your click.
